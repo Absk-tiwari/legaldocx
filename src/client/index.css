@@ -1,0 +1,80 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100dvw;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+:root {
+  --heading-size: 32px;
+  --heading-line-height: 32px;
+  --subheading-size: 14px;
+  --card-width: 520px;
+  --card-padding: 28px 24px;
+  --card-heading-size: 24px;
+  --card-heading-line-height: 27px;
+  --content-gap: 24px;
+  --footer-bottom: 40px;
+  --otp-box-size: 60px;
+  --otp-gap: 7px;
+  --otp-font-size: 24px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --heading-size: 26px;
+    --heading-line-height: 28px;
+    --subheading-size: 13px;
+    --card-width: 90%;
+    --card-padding: 24px 20px;
+    --card-heading-size: 20px;
+    --card-heading-line-height: 24px;
+    --content-gap: 20px;
+    --footer-bottom: 24px;
+    --otp-box-size: 50px;
+    --otp-gap: 6px;
+    --otp-font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --heading-size: 22px;
+    --heading-line-height: 26px;
+    --subheading-size: 12px;
+    --card-width: 94%;
+    --card-padding: 20px 16px;
+    --card-heading-size: 18px;
+    --card-heading-line-height: 22px;
+    --content-gap: 16px;
+    --footer-bottom: 16px;
+    --otp-box-size: 42px;
+    --otp-gap: 5px;
+    --otp-font-size: 18px;
+  }
+}
+
+input::placeholder {
+  color: #999999;
+  font-weight: 510;
+  letter-spacing: 0.3px;
+}
